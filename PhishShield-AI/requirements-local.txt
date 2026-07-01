@@ -1,0 +1,52 @@
+# PhishShield AI – Local dev requirements (Python 3.14 compatible, no pinned versions)
+# Core Web Framework
+fastapi
+uvicorn[standard]
+starlette
+
+# Database
+sqlalchemy[asyncio]
+aiosqlite
+alembic
+
+# Authentication & Security
+python-jose[cryptography]
+passlib[bcrypt]
+pyotp
+python-multipart
+
+# Settings & Config
+pydantic
+pydantic-settings
+python-dotenv
+
+# HTTP Client
+aiohttp
+httpx
+
+# Task Queue
+celery
+redis
+
+# NLP / ML (lightweight — skip heavy torch/transformers)
+scikit-learn
+numpy
+scipy
+tldextract
+
+# Report Generation
+reportlab
+openpyxl
+
+# Email Parsing
+mail-parser
+
+# Utilities
+orjson
+structlog
+
+# Dev / Test
+pytest
+pytest-asyncio
+pytest-cov
+httpx

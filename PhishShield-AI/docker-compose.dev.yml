@@ -1,0 +1,53 @@
+# PhishShield AI – Development Override
+# Usage: docker compose -f docker-compose.yml -f docker-compose.dev.yml up
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.backend
+    command: uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload --log-level debug
+    volumes:
+      - ./backend:/app/backend
+      - ./config:/app/config
+      - ./uploads:/app/uploads
+    environment:
+      DEBUG: "true"
+      APP_ENV: "development"
+      DATABASE_URL: "sqlite+aiosqlite:///./phishdb.sqlite"
+      REDIS_URL: "redis://redis:6379/0"
+      CELERY_BROKER_URL: "redis://redis:6379/1"
+      CELERY_RESULT_BACKEND: "redis://redis:6379/2"
+      JWT_SECRET_KEY: "dev-jwt-secret-do-not-use-in-prod"
+      SECRET_KEY: "dev-app-secret-do-not-use-in-prod"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    volumes:
+      - ./frontend/src:/app/src
+    environment:
+      VITE_API_URL: "http://localhost:8000/api/v1"
+    ports:
+      - "5173:5173"
+
+  celery_worker:
+    command: celery -A backend.tasks.celery_app worker --loglevel=debug --concurrency=1
+    environment:
+      DATABASE_URL: "sqlite+aiosqlite:///./phishdb.sqlite"
+      CELERY_BROKER_URL: "redis://redis:6379/1"
+      CELERY_RESULT_BACKEND: "redis://redis:6379/2"
+
+  # pgAdmin for DB inspection in development
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: phishshield_pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@phishshield.ai
+      PGADMIN_DEFAULT_PASSWORD: pgadmin123
+    ports:
+      - "5050:80"
+    depends_on:
+      - postgres

@@ -1,0 +1,15 @@
+subject,sender,body,label,source
+"URGENT: Your PayPal account has been suspended","security@paypal-support.tk","Dear customer your PayPal account has been limited. Click here immediately to verify: http://paypal-fake.tk/verify Failure to act in 24 hours will result in permanent suspension.",1,synthetic
+"Your Apple ID has been locked","noreply@apple-security.xyz","Your Apple ID was used to sign in from an unrecognized device. Verify your identity immediately at http://apple-secure.ml/unlock",1,synthetic
+"Invoice #INV-2024-001 Payment Due","billing@company-invoice.tk","Please find attached invoice for immediate payment. Wire transfer required by end of day: http://bit.ly/invoice123",1,synthetic
+"Urgent wire transfer request","ceo.office@companydomain.support","I need you to process a wire transfer of $45000 to our new vendor immediately. This is confidential. Do not discuss with anyone.",1,bec
+"Your Microsoft account password expires today","security@microsoft-account.top","Your Microsoft 365 password expires in 1 hour. Update now: http://microsoft-login.gq/reset",1,synthetic
+"Team standup notes - Monday","manager@company.com","Hi team please find the notes from today's standup meeting attached. Action items are due by Friday.",0,benign
+"Quarterly review meeting agenda","hr@company.com","Please join us for the quarterly business review on Friday at 2pm. Dial-in details in the calendar invite.",0,benign
+"Your order has shipped","orders@amazon.com","Your Amazon order #112-3456789 has shipped and will arrive Thursday. Track your package at amazon.com/orders",0,benign
+"Invoice for consulting services","accountant@consultingfirm.com","Dear client please find the invoice for consulting services rendered in October. Payment due net-30. Thank you for your business.",0,benign
+"Security awareness training reminder","training@company.com","This is a reminder that your annual security awareness training is due by end of month. Please complete it in the learning portal.",0,benign
+"ALERT: Unusual sign-in activity detected","noreply@gmail-security.tk","We detected unusual activity on your Google account. Secure your account now: http://google-verify.cf/secure",1,synthetic
+"FedEx Delivery Failed","delivery@fedex-support.xyz","Your FedEx package could not be delivered. To reschedule delivery please update your details: http://fedex-update.ml/reschedule",1,synthetic
+"Congratulations! You won $1000 gift card","rewards@amazon-prizes.tk","You have been selected for an exclusive Amazon reward. Claim your $1000 gift card now: http://amazon-reward.gq/claim",1,synthetic
+"IT Department: Password Reset Required","it-support@company-helpdesk.xyz","All employees must reset passwords by end of day. Use this link: http://company-reset.tk/password",1,synthetic

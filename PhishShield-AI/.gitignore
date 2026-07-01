@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Environment files (keep .env.example)
+config/.env
+.env
+!config/.env.example
+
+# ML models (large binary files)
+backend/machine_learning/models/*.pkl
+backend/machine_learning/models/*.joblib
+backend/machine_learning/models/*.h5
+backend/machine_learning/models/*.pt
+backend/machine_learning/models/*.bin
+!backend/machine_learning/models/.gitkeep
+
+# Uploads
+uploads/
+!uploads/.gitkeep
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.eslintcache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Docker
+docker/nginx/ssl/
+
+# Database
+*.sqlite
+*.db
+postgres_data/
+redis_data/
+
+# Reports (generated)
+reports/generated/
+
+# Alembic (keep versions)
+alembic/__pycache__/
+
+# Coverage
+.coverage.*
+bandit-report.json
+
+# Secrets
+*.pem
+*.key
+*.crt
+!docker/nginx/ssl/.gitkeep
